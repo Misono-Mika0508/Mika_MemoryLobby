@@ -73,5 +73,3 @@ Unity 缓存、个人资料、密钥、旧阶段构建、安装文件、大型�
 克隆时请使用上面的长路径选项，并执行 `git lfs pull`。仅下载普通源码 ZIP 可能得到 LFS 占位文件，建议用 Git 克隆。添加 Unity 工程后可继续修改 C#、场景、模型、美术与音频。
 
 当前 Windows 构建入口为 `GiftCompanion.Editor.SeasideBuild.Run`，使用 Unity 的 `-batchmode -projectPath <GiftCompanion目录> -executeMethod GiftCompanion.Editor.SeasideBuild.Run -logFile <日志路径>` 调用，输出在 `Builds/V2SeasideReview`。完整语音 Runtime 按前文从 v2.0.2 安装目录恢复。
-
-过往原始语音包、历史制作稿和 Editor 本地资料按所有者要求取消上传，并随本地项目清理。main 中的当前源码与素材及 v2.0.2 安装包继续保留。
