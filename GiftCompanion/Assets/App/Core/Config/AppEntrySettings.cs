@@ -9,7 +9,7 @@ namespace GiftCompanion.Core.Config
     {
         public int Version { get; set; } = 1;
         public string StartupMode { get; set; } = "companion";
-        public bool PetEntryEnabled { get; set; }
+        public bool PetEntryEnabled { get; set; } = true;
         public CharacterMode InitialMode => StartupMode == "home" ? CharacterMode.Home : CharacterMode.Companion;
         public static AppEntrySettings Load(string root, CancellationToken ct)
         {
